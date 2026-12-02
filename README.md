@@ -24,6 +24,15 @@ Search millions of stores and check out with one buy tool.
 
 <br>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/hero-dark.webp">
+    <img alt="Sped up. On the left, agent.ts gives the buy tool to a model in a few lines. On the right, the opencommerce chat finds the Adidas Samba OG at adidas.com for $110.00, the shopper picks it, and it lands in the cart while the agent asks where to deliver it." src=".github/assets/hero-light.webp" width="100%">
+  </picture>
+</p>
+
+<br>
+
 <table>
 <tr>
 <td width="33%" valign="top">

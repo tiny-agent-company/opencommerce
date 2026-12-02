@@ -1,0 +1,30 @@
+// Records a real run of chat.opencommerce.sh: frames with timestamps plus phase marks.
+import { chromium } from 'playwright';
+import fs from 'fs';
+const OUT = process.env.OUT || 'rec'; fs.rmSync(OUT, { recursive: true, force: true }); fs.mkdirSync(OUT);
+const ASK = process.env.ASK; const STORE = process.env.STORE; const PRICE = process.env.PRICE || '';
+const b = await chromium.launch();
+const p = await b.newPage({ viewport: { width: 480, height: 820 }, deviceScaleFactor: 2 });
+await p.goto('https://chat.opencommerce.sh', { waitUntil: 'networkidle' });
+const t0 = Date.now(); const marks = {}; const frames = [];
+const mark = (k) => { marks[k] = Date.now() - t0; console.log(k, marks[k]); };
+let run = true;
+const cap = (async () => { let i = 0; while (run) { const t = Date.now() - t0; const f = `${OUT}/f${String(i++).padStart(5, '0')}.png`; await p.screenshot({ path: f }); frames.push({ f, t }); } })();
+await p.waitForTimeout(800);
+const box = p.locator('textarea').first();
+await box.click(); mark('type');
+await p.keyboard.type(ASK, { delay: 35 }); await p.waitForTimeout(300);
+await p.keyboard.press('Enter'); mark('send');
+const card110 = p.locator('.pcard').filter({ hasText: PRICE }).filter({ hasText: STORE }).first();
+await p.locator('.pcard').first().waitFor({ timeout: 30000 }); mark('cards'); await card110.waitFor({ timeout: 30000 });
+await p.getByText(/which one|tell me which/i).first().waitFor({ timeout: 90000 }); mark('reply');
+await p.waitForTimeout(1200);
+await card110.locator('.pcard-img').first().click(); mark('pick');
+const sizeQ = p.getByText(/which size/i).first();
+const asked = await sizeQ.waitFor({ timeout: 45000 }).then(() => true, () => false);
+if (asked) { mark('sizeq'); await p.waitForTimeout(1500); await box.click(); await p.keyboard.type("men's 10", { delay: 45 }); await p.keyboard.press('Enter'); mark('sizea'); }
+mark('cart'); await p.waitForTimeout(25000); mark('end');
+run = false; await cap;
+console.log((await p.locator('body').innerText()).slice(-700));
+fs.writeFileSync(`${OUT}/index.json`, JSON.stringify({ marks, frames }));
+await b.close();
