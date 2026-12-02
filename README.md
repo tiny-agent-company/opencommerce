@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://opencommerce.sh">
+<a href="https://opencommerce.sh/?utm_source=github&utm_medium=directory&utm_campaign=dev-directories&utm_content=opencommerce-readme">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.png">
     <img alt="opencommerce, product by Agentcard. OpenRouter for commerce: one endpoint, every online store." src=".github/assets/banner-light.png" width="100%">
@@ -14,11 +14,11 @@ Search millions of stores and check out with one buy tool.
 
 <br>
 
-[Website](https://opencommerce.sh) &nbsp;·&nbsp; [Docs](https://docs.agentcard.com/commerce-sdk/quickstart) &nbsp;·&nbsp; [Live demo](https://chat.opencommerce.sh) &nbsp;·&nbsp; [Monitoring](https://opencommerce.sh/#monitoring) &nbsp;·&nbsp; [Pricing](https://opencommerce.sh/#pricing) &nbsp;·&nbsp; [FAQ](https://opencommerce.sh/faq)
+[Website](https://opencommerce.sh/?utm_source=github&utm_medium=directory&utm_campaign=dev-directories&utm_content=opencommerce-readme) &nbsp;·&nbsp; [Docs](https://docs.agentcard.com/commerce-sdk/quickstart?utm_source=github&utm_medium=directory&utm_campaign=dev-directories&utm_content=opencommerce-readme) &nbsp;·&nbsp; [Live demo](https://chat.opencommerce.sh/?utm_source=github&utm_medium=directory&utm_campaign=dev-directories&utm_content=opencommerce-readme) &nbsp;·&nbsp; [Monitoring](https://opencommerce.sh/?utm_source=github&utm_medium=directory&utm_campaign=dev-directories&utm_content=opencommerce-readme#monitoring) &nbsp;·&nbsp; [Pricing](https://opencommerce.sh/?utm_source=github&utm_medium=directory&utm_campaign=dev-directories&utm_content=opencommerce-readme#pricing) &nbsp;·&nbsp; [FAQ](https://opencommerce.sh/faq?utm_source=github&utm_medium=directory&utm_campaign=dev-directories&utm_content=opencommerce-readme)
 
 [![npm](https://img.shields.io/npm/v/@agent-cards/commerce-sdk?label=%40agent-cards%2Fcommerce-sdk&color=2e3ae8&labelColor=171818)](https://www.npmjs.com/package/@agent-cards/commerce-sdk)
-[![MCP](https://img.shields.io/badge/MCP-mcp.opencommerce.sh-2e3ae8?labelColor=171818)](https://docs.agentcard.com/commerce-mcp)
-[![Product by Agentcard](https://img.shields.io/badge/product%20by-Agentcard-2e3ae8?labelColor=171818)](https://agentcard.com)
+[![MCP](https://img.shields.io/badge/MCP-mcp.opencommerce.sh-2e3ae8?labelColor=171818)](https://docs.agentcard.com/commerce-mcp?utm_source=github&utm_medium=directory&utm_campaign=dev-directories&utm_content=opencommerce-readme)
+[![Product by Agentcard](https://img.shields.io/badge/product%20by-Agentcard-2e3ae8?labelColor=171818)](https://agentcard.com/?utm_source=github&utm_medium=directory&utm_campaign=dev-directories&utm_content=opencommerce-readme)
 
 </div>
 
@@ -35,7 +35,7 @@ One endpoint, no merchant integrations, no browser needed.
 <td width="33%" valign="top">
 
 ### Speed optimized
-Search catalogues and make purchases in under 10s.
+Search catalogues and make purchases in seconds.
 
 </td>
 <td width="33%" valign="top">
@@ -86,7 +86,7 @@ const buy = buyTool({
 // Give `buy` to your model as a tool.
 ```
 
-[Quickstart →](https://docs.agentcard.com/commerce-sdk/quickstart)
+[Quickstart →](https://docs.agentcard.com/commerce-sdk/quickstart?utm_source=github&utm_medium=directory&utm_campaign=dev-directories&utm_content=opencommerce-readme)
 
 </details>
 
@@ -100,7 +100,7 @@ Server: https://mcp.opencommerce.sh/mcp (Streamable HTTP)
 Header: Authorization: Bearer $AGENTCARD_CLIENT_ID:$AGENTCARD_CLIENT_SECRET
 ```
 
-[Connect to the MCP server →](https://docs.agentcard.com/commerce-mcp)
+[Connect to the MCP server →](https://docs.agentcard.com/commerce-mcp?utm_source=github&utm_medium=directory&utm_campaign=dev-directories&utm_content=opencommerce-readme)
 
 </details>
 
@@ -134,7 +134,7 @@ const { reply, catalog, conversation_id } = await fetch(`${API}/buy`, {
 }).then((res) => res.json());
 ```
 
-[Purchase API →](https://docs.agentcard.com/purchase-api/http)
+[Purchase API →](https://docs.agentcard.com/purchase-api/http?utm_source=github&utm_medium=directory&utm_campaign=dev-directories&utm_content=opencommerce-readme)
 
 </details>
 
@@ -142,11 +142,11 @@ const { reply, catalog, conversation_id } = await fetch(`${API}/buy`, {
 
 We test the purchase flow at each monitored store, from search to checkout.
 
-[Open monitoring →](https://opencommerce.sh/#monitoring)
+[Open monitoring →](https://opencommerce.sh/?utm_source=github&utm_medium=directory&utm_campaign=dev-directories&utm_content=opencommerce-readme#monitoring)
 
 ## Shopping for yourself?
 
-[Add opencommerce to your own assistant →](https://docs.agentcard.com/opencommerce/assistants/overview)
+[Add opencommerce to your own assistant →](https://try.opencommerce.sh/?utm_source=github&utm_medium=directory&utm_campaign=dev-directories&utm_content=opencommerce-readme)
 
 <br>
 
@@ -154,7 +154,7 @@ We test the purchase flow at each monitored store, from search to checkout.
 
 <sub>PRODUCT BY</sub>
 
-<a href="https://agentcard.com">
+<a href="https://agentcard.com/?utm_source=github&utm_medium=directory&utm_campaign=dev-directories&utm_content=opencommerce-readme">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/agentcard-dark.svg">
     <img alt="Agentcard" src=".github/assets/agentcard-light.svg" width="160">
