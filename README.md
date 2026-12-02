@@ -3,7 +3,7 @@
 <a href="https://opencommerce.sh/?utm_source=github&utm_medium=directory&utm_campaign=dev-directories&utm_content=opencommerce-readme">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.png">
-    <img alt="opencommerce, product by Agentcard. OpenRouter for commerce: one endpoint, every online store." src=".github/assets/banner-light.png" width="100%">
+    <img alt="opencommerce, product by Agentcard. OpenRouter for commerce: one endpoint, millions of online stores." src=".github/assets/banner-light.png" width="100%">
   </picture>
 </a>
 
