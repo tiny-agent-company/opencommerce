@@ -90,7 +90,7 @@ const buy = buyTool({
 
 </details>
 
-<details>
+<details open>
 <summary><b>MCP</b></summary>
 
 <br>
@@ -104,7 +104,7 @@ Header: Authorization: Bearer $AGENTCARD_CLIENT_ID:$AGENTCARD_CLIENT_SECRET
 
 </details>
 
-<details>
+<details open>
 <summary><b>API</b></summary>
 
 <br>
