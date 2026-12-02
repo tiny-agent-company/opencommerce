@@ -161,6 +161,6 @@ We test the purchase flow at each monitored store, from search to checkout.
   </picture>
 </a>
 
-<sub>The OpenRouter for commerce. Buy from any online store from a single endpoint.</sub>
+<sub>We want agents to buy anything online that you can buy as a human.</sub>
 
 </div>
